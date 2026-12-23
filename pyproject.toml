@@ -1,0 +1,6 @@
+[project]
+name = "puppy-vector"
+version = "1.1.0"
+description = "小狗向量库：本地集合/分块/TF-IDF 向量化/余弦搜索/元数据过滤（无广告）"
+requires-python = ">=3.9"
+dependencies = []
